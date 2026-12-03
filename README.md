@@ -1,6 +1,6 @@
-<div align="center">
+<!-- <div align="center">
 
-<img src="./assets/papeis-de-parede-estandarte.gif" width="95%" />
+<img src="./assets/papeis-de-parede-estandarte.gif" width="95%" /> -->
 
 # ✦ 𝙳𝚠𝚊𝚛𝚔𝚊𝚍𝚑𝚒𝚜𝚑 𝙺𝚊𝚙𝚜𝚎 ✦
 
